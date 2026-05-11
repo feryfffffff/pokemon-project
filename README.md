@@ -1,3 +1,25 @@
+# Pokemon Project - UTS Pemrograman Web
+
+## Nama
+Candra Ardiansah
+
+## Deskripsi
+Aplikasi web Pokemon menggunakan Public API dari PokeAPI.
+
+## Fitur
+- Menampilkan daftar pokemon
+- Search pokemon
+- Filter berdasarkan type
+- Detail pokemon
+- Responsive UI
+
+## API
+https://pokeapi.co/
+
+## Video Demo
+LINK_VIDEO_KAMU
+
+
 # 🎮 PokéDex — Project PHP Pemrograman Web 2
 
 Project ini menggunakan **PokeAPI** (https://pokeapi.co) untuk menampilkan data Pokemon lengkap dengan tampilan dark mode yang keren.
