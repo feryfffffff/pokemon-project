@@ -17,7 +17,7 @@ Aplikasi web Pokemon menggunakan Public API dari PokeAPI.
 https://pokeapi.co/
 
 ## Video Demo
-LINK_VIDEO_KAMU
+(https://youtu.be/SmF0AF6oywY)
 
 
 # 🎮 PokéDex — Project PHP Pemrograman Web 2
